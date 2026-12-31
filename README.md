@@ -3,7 +3,8 @@
 Une simple application de listes de tâches avec une gestion de comptes utilisateurs via un serveur.
 Ce logiciel est composé d'un frontend en React avec TypeScript et un backend avec express et une base de données avec SQLite.
 
-<img width="750"  alt="Liste de tâches" src="https://github.com/user-attachments/assets/47775deb-a44e-4f66-8508-b452e3a6d13b" />
+<img width="867" height="506" alt="Liste de tâches" src="https://github.com/user-attachments/assets/6c13dfcd-e182-4adc-a083-f100ab07f0af" />
+
 
 ## Lancer le projet en mode stable (production)
 
